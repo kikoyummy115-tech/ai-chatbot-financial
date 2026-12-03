@@ -1,0 +1,14 @@
+[Unit]
+Description=Rasa Core Server
+After=network.target rasa-actions.service
+
+[Service]
+User=youruser
+WorkingDirectory=/path/to/ai chatbot financial
+EnvironmentFile=/path/to/ai chatbot financial/.env
+ExecStart=/path/to/ai chatbot financial/.venv/bin/rasa run --enable-api --cors "*" --port 5005
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+[Unit]
+Description=Gunicorn Flask API for Financial Chatbot
+After=network.target rasa-server.service
+
+[Service]
+User=youruser
+WorkingDirectory=/path/to/ai chatbot financial
+EnvironmentFile=/path/to/ai chatbot financial/.env
+ExecStart=/path/to/ai chatbot financial/.venv/bin/gunicorn --bind 127.0.0.1:8000 --workers 2 flaskapi.app:app
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

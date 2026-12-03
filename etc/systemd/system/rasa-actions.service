@@ -1,0 +1,14 @@
+[Unit]
+Description=Rasa Action Server
+After=network.target
+
+[Service]
+User=youruser
+WorkingDirectory=/path/to/ai chatbot financial
+EnvironmentFile=/path/to/ai chatbot financial/.env
+ExecStart=/path/to/ai chatbot financial/.venv/bin/rasa run actions --port 5055
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
