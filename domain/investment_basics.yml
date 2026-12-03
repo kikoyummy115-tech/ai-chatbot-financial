@@ -1,0 +1,12 @@
+
+responses:
+  utter_investment_basics:
+    - text: >
+        Cross-border investment between Cambodia and
+        Vietnam can involve company registration,
+        foreign ownership restrictions, taxation,
+        currency exchange, banking requirements,
+        and differences in local regulations.
+        Requirements depend on the sector and type
+        of investment. Which country and industry
+        are you interested in?

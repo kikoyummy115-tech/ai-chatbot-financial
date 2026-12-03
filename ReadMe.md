@@ -1,107 +1,248 @@
-# Flask API & RASA PRO
+<div align="center">
 
-1. Building AI Chatbot
-2. Cambodia & Vietnam Investment
+# CAVI AI
 
-# Chatgpt studies example
+### Cross-Border Financial Intelligence for Cambodia and Vietnam
 
-# AngkorFresh Cambodia: The Mango Factory Adventure!
+**A conversational AI platform designed to make Cambodia–Vietnam investment information more accessible, understandable, and actionable.**
 
-_(Explained like you are 10 years old)_
+[![Python](https://img.shields.io/badge/Python-Backend-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Rasa](https://img.shields.io/badge/Conversational_AI-Rasa-5A17EE)](https://rasa.com/)
+[![Flask](https://img.shields.io/badge/API-Flask-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Product](https://img.shields.io/badge/Product-Fintech%20AI-14B8A6)]()
 
----
-
-### 1. What is the Story Here?
-
-Imagine you run a super popular fruit snack shop in **Phnom Penh, Cambodia** called **AngkorFresh**.
-You make delicious dried mangoes and dragon fruit bags.
-Right now, you buy fruit, pack it in Cambodia, and sell it. But you have a big idea:
-
-> _"What if we build a brand new fruit-packing factory right next door in **Southern Vietnam**?"_
-
-By building a factory in Vietnam:
-
-- The fruit is fresher because mango farms are right down the street.
-- Trucks can deliver snacks to supermarkets in Vietnam and Cambodia much faster.
-
-**The Big Problem:** Building the factory costs **$2,000,000 USD** on Day 1 (Year 0). The big boss (the CFO, Ms. Sok Dara) asks:
-
-> _"If we spend that $2 Million today, will our company in Cambodia actually become richer, or are we going to lose our shirts?"_
+</div>
 
 ---
 
-### 2. The 5 Big Traps You Must Watch Out For
+## Overview
 
-#### Trap 1: "Project Money" vs. "Parent Money" (The Remote Piggy Bank)
+**CAVI AI** is a proposed financial intelligence platform focused on the Cambodia–Vietnam corridor. It is designed to help investors and other users explore cross-border investment topics through natural-language conversations, with a modular architecture that can evolve alongside product, data, and regulatory requirements.
 
-Just because the factory in Vietnam makes money does not mean that money automatically appears in your bank account in Cambodia!
+The platform brings together a conversational interface, an API layer, and Rasa-powered dialogue orchestration. This structure provides a foundation for guided financial inquiries, country-specific information workflows, and future integrations with trusted financial and market-data sources.
 
-- **Project Cash:** Money earned by the factory in Vietnam.
-- **Parent Cash:** The actual dollars that make it across the border into Phnom Penh.
-  Between the Vietnam factory and your home pocket, there are toll booths:
+CAVI AI's product direction is to make complex financial information easier to navigate across markets, languages, and user needs—while keeping responses transparent about their sources, limitations, and appropriate use.
 
-1. **Local taxes** in Vietnam take a bite.
-2. **Fruit stock (Working Capital):** You have to leave cash in Vietnam to buy next month's fresh mangoes.
-3. **Remittance rules:** You might only send **80% or 90%** of the cash home each year, leaving some behind for safety.
+## The Opportunity
 
-#### Trap 2: The Currency Converter Roller Coaster (VND to USD)
+Cross-border investment decisions can require users to navigate different markets, financial terminology, languages, data sources, and business environments. CAVI AI is being designed to reduce that friction by providing a single conversational entry point for Cambodia–Vietnam financial information.
 
-In Vietnam, people pay you in **Vietnamese Dong (VND)**. But your bosses in Cambodia count their money in **US Dollars (USD)**.
+### Product objectives
 
-- If today $1 = 25,000$ Dong, and tomorrow $1 = 26,000$ Dong, the Dong got **weaker** (depreciated).
-- When you bring your Dong to the bank to buy Dollars, you get **fewer Dollars** than before! Even if sales were great in Vietnam, currency changes can melt your profit.
+- **Improve accessibility:** Make financial and investment information easier to explore using natural language.
+- **Support cross-border discovery:** Organize information relevant to Cambodia and Vietnam in one conversational experience.
+- **Enable modular growth:** Keep the interface, API, conversation logic, and future data integrations separable.
+- **Build toward trust:** Design for clear explanations, reliable sources, privacy, and appropriate safeguards.
+- **Prepare for multilingual interaction:** Support a product direction that can serve users across language preferences as language capabilities are implemented and validated.
 
-#### Trap 3: Working Capital (The Locked-Up Coins)
+## Product Capabilities
 
-You can't just count Sales minus Costs. To run a fruit factory, you have to:
+The capabilities available in a deployment depend on its configured flows, actions, API routes, and connected data sources.
 
-- Buy crates of mangoes before you sell them (Inventory).
-- Let grocery stores pay you 30 days after delivery (Accounts Receivable).
-  That means real cash is **frozen** inside the factory walls. You only get that cash back when the project shuts down at the end of Year 5!
+| Capability area                         | Product direction                                                                                               |
+| --------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Conversational financial assistant      | Guide users through financial questions and structured conversations.                                           |
+| Cambodia–Vietnam investment information | Support discovery of relevant cross-border topics and market information.                                       |
+| API-based integration                   | Connect the chat experience with conversational services and application logic.                                 |
+| Modular conversation workflows          | Add and maintain use cases through configurable flows and custom actions.                                       |
+| Multilingual experience                 | Provide a foundation for language-aware interactions as supported language workflows are integrated and tested. |
+| Extensible data layer                   | Enable future connections to verified market, economic, and financial information providers.                    |
 
-#### Trap 4: What if Things Go Wrong? (The 3 Scenarios)
+The table describes the product scope and direction; it does not imply that every capability or external integration is already live.
 
-We test three possible futures:
+## System Architecture
 
-1. **Base Case (Sunny Day):** Everything goes as planned (Sales grow 5%, costs grow 4%).
-2. **Downside (Stormy Day):** People buy 10% less, costs rise fast (+6%), and the Dong loses 3% of its value every year. Does the project still make money?
-3. **Upside (Party Day):** High sales (+7%), slow costs (+3%), and strong currency.
+CAVI AI is organized around modular components so the user experience, API layer, conversational orchestration, and application-specific logic can evolve independently.
 
-#### Trap 5: Net Present Value (NPV) & Time Travel for Money
-
-A dollar today is worth more than a dollar 5 years from now (because a dollar today can earn interest in a bank!).
-
-- We use a **Discount Rate (10%)** to shrink future dollars back to what they are worth today.
-- If we add up all the future shrunken dollars and subtract the **$2,000,000** we spent on Day 0:
-  - If **NPV > 0 (Positive)**: The factory creates new wealth! 🎉
-  - If **NPV < 0 (Negative)**: The factory destroys wealth. Walk away! 🛑
-
----
-
-### 3. How the AI Financial Assistant Helps
-
-You have a robot sidekick on your computer!
-
-- **What it does well:** It spots missing questions (like _"Hey, did you check the Vietnam corporate tax rate?"_), builds spreadsheet templates, and calculates Downside scenarios in seconds.
-- **What it CANNOT do:** It cannot make the final decision. It must never invent fake tax laws, and humans must double-check all its math.
-
----
-
-### 4. Summary Table for the Investment Committee
-
-| Step           | What happens?                                        | Example                                         |
-| :------------- | :--------------------------------------------------- | :---------------------------------------------- |
-| **Year 0**     | Pay upfront to build the factory                     | $-\$2,000,000$ cash outflow                     |
-| **Years 1–5**  | Factory sells fruit, pays workers, pays tax          | Generates Vietnamese Dong (VND)                 |
-| **Each Year**  | Send dividends back to Phnom Penh                    | Convert VND to USD at current rate              |
-| **Year 5 End** | Sell old machinery & get back frozen working capital | Terminal Cash Flow boost                        |
-| **Decision**   | Discount all USD cash flows at 10%                   | If total is higher than $\$2\text{M}$, approve! |
-
-```eof
-
-### Overview of Generated Materials
-1. **The 10-Year-Old Explanation Guide (`AngkorFresh_Case_Analysis_ELI10.md`)**: Demystifies corporate cross-border appraisal concepts—such as project vs. parent cash flows, exchange rate effects ($S = \text{VND/USD}$), working capital lockup, and NPV logic—using simple analogies.
-2. **Interactive 10-Question Quiz (`angkorfresh_case_quiz.json`)**: Delivers targeted practice questions focusing on cross-border tax frictions, currency depreciation formulas, working capital mechanics, scenario construction, and AI governance.
-
-Good luck tackling the quiz—take your time analyzing each scenario!
+```mermaid
+flowchart TD
+    U[Investor / User] <--> UI[Web Chat Interface]
+    UI <--> API[Flask API Layer]
+    API <--> RASA[Rasa Conversation Server]
+    RASA <--> FLOW[Flows, Domain and Dialogue Configuration]
+    RASA <--> ACT[Custom Action Server]
+    ACT <--> SVC[Application Services]
+    SVC <--> DATA[Trusted Financial and Market Data Sources]
 ```
+
+### Request lifecycle
+
+1. **User interaction:** A user submits a financial or investment-related question through the chat interface.
+2. **API handling:** The Flask layer receives the request and forwards it to the conversational backend.
+3. **Intent and flow orchestration:** Rasa processes the message and selects the relevant conversational path.
+4. **Business logic:** Custom actions perform the application-specific operations configured for that workflow.
+5. **Information retrieval:** Where implemented, application services can retrieve or validate information through connected data sources.
+6. **Response delivery:** The resulting response is returned to the interface for the user.
+
+The diagram represents the intended modular architecture. Actual data-source connections, operational controls, and production deployment arrangements must be confirmed against the deployed implementation.
+
+## Technology Stack
+
+| Technology | Role                                                         |
+| ---------- | ------------------------------------------------------------ |
+| Python     | Backend application development                              |
+| Rasa       | Conversational orchestration, flows, and dialogue management |
+| Flask      | HTTP API and application integration layer                   |
+| YAML       | Conversation and service configuration                       |
+| pytest     | Automated testing                                            |
+| uv         | Python dependency and command management where configured    |
+
+## Repository Structure
+
+```text
+ai-chatbot-financial/
+├── actions/          # Custom Rasa actions
+├── data/
+│   └── flows/        # Conversation flow definitions
+├── db/               # Database-related project resources
+├── domain/           # Domain and configuration resources
+├── e2e_tests/        # End-to-end tests
+├── flaskapi/         # Flask API application
+├── models/           # Trained Rasa model artifacts
+├── tests/            # Automated tests
+├── config.yml        # Rasa model configuration
+├── credentials.yml   # Channel credentials
+├── endpoints.yml     # Rasa endpoint configuration
+├── requirements.txt  # Python dependencies
+├── Makefile          # Common development commands
+└── README.md         # Project documentation
+```
+
+This structure reflects the repository layout; individual components and available commands may vary as the implementation evolves.
+
+## Getting Started
+
+### Prerequisites
+
+- Git
+- A Python version compatible with the project's dependencies
+- The Rasa distribution and version required by this repository
+- `uv` if using the repository's uv-based workflow
+- Required environment variables, service credentials, and licenses for the selected deployment
+
+**Version compatibility matters.** Review `requirements.txt`, the project's environment files, and the installed Rasa version before installing dependencies. Do not mix incompatible Rasa Pro and Rasa Open Source packages in the same environment.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ngetchansakada-hub/ai-chatbot-financial.git
+cd ai-chatbot-financial
+```
+
+### 2. Configure the environment
+
+Use the dependency manager and lockfile provided by the current repository. If a compatible `uv` project and lockfile are present:
+
+```bash
+uv sync
+```
+
+Otherwise, follow the repository's supported installation process for `requirements.txt` and the selected Rasa version. Configure required environment variables and service endpoints before starting the application.
+
+### 3. Validate and train the assistant
+
+From the repository root, using the project's configured environment:
+
+```bash
+uv run rasa data validate
+uv run rasa train
+```
+
+These commands assume the installed Rasa distribution supports the shown CLI options.
+
+## Running the Services
+
+The exact commands depend on the entry points and endpoint configuration in the current checkout. The following illustrates the expected service separation; confirm each command against the installed Rasa version and the project's files before use.
+
+**Rasa conversation server**
+
+```bash
+uv run rasa run --port 5005 --credentials credentials.yml
+```
+
+**Custom action server**
+
+```bash
+uv run rasa run actions
+```
+
+**Flask API**
+
+Start the Flask application using its actual entry point in `flaskapi/` and the environment settings required by the project. For example, if the application exposes a compatible `app.py` entry point:
+
+```bash
+python app.py
+```
+
+Run each required service in a separate terminal. Configure the frontend to use the correct API URL for the environment in which it is running.
+
+## Testing and Validation
+
+Run the test target defined by the repository:
+
+```bash
+make test
+```
+
+For the financial-model test file, if present:
+
+```bash
+python -m pytest tests/test_financial_model.py -q
+```
+
+Validate conversation data before training:
+
+```bash
+uv run rasa data validate
+```
+
+Test coverage should expand alongside the product to include API behavior, conversation flows, input validation, error handling, data-source failures, access control, and end-to-end scenarios. Tests that depend on external services require those services and their environment variables to be configured.
+
+## Security, Privacy, and Responsible Financial Information
+
+Trust is a core requirement for a financial product. Production deployment should be supported by controls appropriate to the data handled, integrations enabled, and jurisdictions in scope.
+
+Key areas to address include:
+
+- **Secrets management:** Keep API keys, credentials, and tokens out of source control. Use environment-based configuration or a managed secrets solution.
+- **Data protection:** Minimize the collection and retention of personal and financial data, and apply appropriate access controls and encryption.
+- **Input and API security:** Validate requests server-side, apply authentication and authorization where required, and protect endpoints against abuse.
+- **Information quality:** Prefer authoritative, traceable sources for financial information and communicate data freshness and limitations.
+- **Human accountability:** Avoid presenting generated content as guaranteed financial advice. Provide appropriate disclosures and escalation paths.
+- **Transaction safeguards:** Any future transaction-related integration requires explicit authorization, strong verification, confirmation, auditability, and appropriate operational controls.
+- **Regulatory review:** Assess applicable requirements in Cambodia and Vietnam before offering regulated services or handling sensitive financial activities.
+
+These are product and deployment requirements, not assertions that every control or certification is already in place. Do not commit real customer data, banking credentials, or other secrets to the repository.
+
+## Development Roadmap
+
+Potential workstreams for the product include:
+
+- Expand and validate Cambodia–Vietnam investment conversation flows.
+- Strengthen English, Khmer, and Vietnamese language workflows.
+- Integrate verified financial, economic, and market-data sources where licensing permits.
+- Improve API documentation, observability, logging, and operational monitoring.
+- Expand automated tests, security review, and deployment automation.
+- Define production-readiness criteria for privacy, reliability, data quality, and applicable regulatory obligations.
+
+Roadmap items are forward-looking and should be updated as milestones are completed.
+
+## Project Status
+
+CAVI AI is being developed as a fintech product proposal with a modular software foundation. The current capabilities should be evaluated against the implementation in this repository and the configuration of each deployment. Production readiness depends on completed integrations, testing, security controls, operational processes, and applicable regulatory review.
+
+## Disclaimer
+
+CAVI AI is intended to support access to financial and investment information. Unless explicitly implemented, verified, and appropriately authorized, it should not be assumed to provide regulated financial services, personalized investment advice, execute transactions, or connect to live banking systems. Users should independently verify important information and consult qualified professionals when appropriate.
+
+## Repository
+
+[github.com/ngetchansakada-hub/ai-chatbot-financial](https://github.com/ngetchansakada-hub/ai-chatbot-financial)
+
+---
+
+<div align="center">
+
+**CAVI AI — Connecting financial information across Cambodia and Vietnam.**
+
+</div>

@@ -1,0 +1,84 @@
+
+flows:
+
+  explain_investment_basics:
+    description: >
+      Explain cross-border investment between Cambodia and
+      Vietnam, market entry, ownership, business registration,
+      investment opportunities, and major risks.
+    steps:
+      - action: utter_investment_basics
+
+  forecast_sales:
+    description: Forecast sales over multiple years using
+      a starting sales value and annual growth rate.
+    steps:
+      - collect: starting_sales
+      - collect: sales_growth_rate
+      - collect: forecast_years
+      - action: action_forecast_sales
+
+  forecast_operating_costs:
+    description: >
+      Help calculate projected cash operating costs,
+      annual cost growth, and forecast operating expenses.
+      Explain why depreciation must be treated separately.
+    steps:
+      - action: action_forecast_operating_costs
+
+  calculate_depreciation:
+    description: >
+      Explain depreciation, depreciable asset bases,
+      straight-line depreciation, residual values, and
+      why working capital is not depreciated.
+    steps:
+      - action: utter_depreciation_explanation
+
+  calculate_taxable_profit:
+    description: >
+      Explain EBIT, taxable operating profit, tax
+      calculations, and how illustrative tax assumptions
+      affect the investment appraisal.
+    steps:
+      - action: utter_tax_explanation
+
+  reconcile_operating_cash_flow:
+    description: >
+      Explain how to reconcile EBIT and taxes to operating
+      cash flow by adding back non-cash depreciation and
+      identifying working-capital and capital-expenditure
+      movements.
+    steps:
+      - action: utter_operating_cash_flow
+
+  model_working_capital:
+    description: >
+      Help calculate initial working capital, additional
+      annual working-capital investment, and potential
+      recovery at the end of the investment period.
+    steps:
+      - action: utter_working_capital
+
+  calculate_parent_npv:
+    description: >
+      Help evaluate an investment using NPV, discount rates,
+      parent-company remittances, currency translation,
+      and cash flows received by the Cambodian parent.
+    steps:
+      - action: action_calculate_parent_npv
+
+  compare_scenarios:
+    description: >
+      Compare base, downside, and upside investment
+      scenarios involving sales, costs, remittance
+      proportions, and exchange-rate assumptions.
+    steps:
+      - action: action_compare_scenarios
+
+  validate_financial_model:
+    description: >
+      Review a five-year investment model for arithmetic
+      errors, double-counting, inconsistent currencies,
+      missing cash flows, and unsupported assumptions.
+    steps:
+      - action: action_validate_financial_model

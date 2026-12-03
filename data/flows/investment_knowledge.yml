@@ -1,0 +1,11 @@
+flows:
+  answer_investment_statistics:
+    description: >
+      Answer questions about investment between Cambodia
+      and Vietnam. This includes the number of investment
+      projects, registered investment capital, investment
+      sectors, and the direction of investment between
+      the two countries.
+
+    steps:
+      - action: action_get_investment_statistics

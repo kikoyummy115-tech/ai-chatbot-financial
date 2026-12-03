@@ -1,0 +1,26 @@
+flows:
+  investment_appraisal:
+    name: Investment appraisal
+    description: >
+      Evaluate a cross-border investment project,
+      calculate its financial value, and assess
+      the risks for the parent company.
+
+    steps:
+      - collect: initial_investment
+        description: Total initial investment in USD.
+
+      - collect: annual_revenue
+        description: Expected first-year revenue in USD.
+
+      - collect: annual_operating_cost
+        description: Expected first-year operating costs in USD.
+
+      - collect: project_years
+        description: Number of years in the project.
+
+      - action: action_validate_initial_investment
+
+      - action: action_calculate_investment_appraisal
+
+      - action: utter_investment_appraisal_complete

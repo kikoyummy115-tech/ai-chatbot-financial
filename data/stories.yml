@@ -1,0 +1,4 @@
+- story: reset parameters
+  steps:
+    - intent: reset_parameters
+    - action: action_reset_parameters

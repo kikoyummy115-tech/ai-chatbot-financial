@@ -1,22 +1,49 @@
-version: "3.1"
+actions:
+  - action_validate_initial_investment
+  - action_forecast_sales
+  - action_forecast_operating_costs
+  - action_calculate_parent_npv
+  - action_compare_scenarios
+  - action_validate_financial_model
+  - action_get_investment_statistics
 
 slots:
+  initial_investment:
+    type: text
+    mappings:
+      - type: from_llm
+
+  starting_sales:
+    type: float
+    mappings:
+      - type: from_llm
+
+  working_capital:
+    type: float
+    mappings:
+      - type: from_llm
+
+  sales_growth_rate:
+    type: float
+    mappings:
+      - type: from_llm
+
+  forecast_years:
+    type: float
+    mappings:
+      - type: from_llm
+
   return_value:
-    type: any
-    mappings:
-      - type: controlled
-
-  expense_amount:
     type: text
     mappings:
-      - type: controlled
+      - type: custom
 
-  expense_category:
-    type: text
-    mappings:
-      - type: controlled
+responses:
+  utter_ask_starting_sales:
+    - text: "What are your starting annual sales in USD?"
 
-  expense_description:
-    type: text
-    mappings:
-      - type: controlled
+  utter_ask_sales_growth_rate:
+    - text: "What is the expected annual sales growth rate? For example, 5%."
+
+  utter_ask_forecast_years:
+    - text: "How many years should I forecast?"

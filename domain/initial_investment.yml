@@ -1,0 +1,14 @@
+responses:
+  utter_introduce_cash_flow_model:
+    - text: >
+        Let's build the initial investment model for
+        AngkorFresh Cambodia's proposed facility in Vietnam.
+
+        The case gives a total initial investment of
+        USD 2,000,000, including USD 250,000 in working
+        capital. First, let's identify the two components.
+
+  utter_ask_working_capital:
+    - text: >
+        How much of the total investment is allocated
+        to initial working capital? Enter the amount in USD.

@@ -1,0 +1,277 @@
+
+responses:
+
+  utter_investment_overview:
+    - text: >
+        Cross-border investment means investing in a business,
+        project, or financial asset in another country. For
+        Cambodia and Vietnam, an investor should investigate
+        market demand, ownership rules, business registration,
+        taxation, banking, foreign exchange, logistics, and
+        the ability to transfer profits. The exact requirements
+        depend on the sector, investment structure, and
+        applicable laws. Are you interested in financial
+        analysis, regulation, or market opportunities?
+
+  utter_npv:
+    - text: >
+        Net Present Value (NPV) measures the present value of
+        expected future cash flows minus the initial investment.
+        Formula: NPV = sum of CF_t / (1+r)^t - initial investment,
+        where CF_t is cash flow in period t and r is the discount
+        rate per period. A positive NPV means the project exceeds
+        the chosen required return under the assumptions used.
+        A negative NPV means it falls short. For a Cambodian
+        investor evaluating a Vietnamese factory, estimate cash
+        flows in a consistent currency and account for taxes,
+        operating costs, capital expenditure, and currency risk.
+        NPV depends on the quality of the forecasts and discount rate.
+
+  utter_discount_rate:
+    - text: >
+        The discount rate converts future money into present
+        value and reflects the time value of money and relevant
+        risks. It may be based on a required return or a weighted
+        average cost of capital (WACC), depending on the valuation.
+        A higher discount rate generally lowers the present value
+        of future cash flows. For a Cambodia-Vietnam project,
+        consider country risk, financing costs, inflation,
+        currency denomination, and project-specific uncertainty.
+        Avoid adding the same risk twice if it is already reflected
+        in the cash flows or discount rate.
+
+  utter_irr:
+    - text: >
+        Internal Rate of Return (IRR) is the discount rate that
+        makes a project's NPV equal to zero. Investors often
+        compare IRR with a suitable required return, but IRR can
+        be misleading when cash flows change sign more than once,
+        projects differ in size, or projects have different
+        timing. NPV is often more useful for measuring value
+        created. For a cross-border project, ensure cash flows
+        and the hurdle rate use consistent currency and timing
+        assumptions. IRR is a forecast, not a guaranteed return.
+
+  utter_bonds:
+    - text: >
+        A bond is a debt security issued by a government,
+        company, or other eligible issuer. Investors may receive
+        coupon payments and principal repayment according to
+        the bond terms. Key concepts include face value, coupon
+        rate, maturity, yield to maturity, credit risk, and
+        liquidity risk. Bond prices generally fall when market
+        yields rise, all else equal. Before considering Cambodian
+        or Vietnamese bonds, verify the issuer, currency,
+        repayment terms, creditworthiness, market liquidity,
+        applicable taxes, and whether foreign investors can
+        legally access the instrument. Returns are not guaranteed.
+
+  utter_tax:
+    - text: >
+        Cross-border investment can involve corporate income
+        tax, withholding taxes on dividends or interest,
+        value-added tax, payroll obligations, and taxes on
+        capital gains, depending on the transaction and law.
+        A tax treaty may affect how some income is taxed, but
+        eligibility and conditions must be checked. For a
+        Cambodia-Vietnam investment, establish where the company
+        operates, where income arises, who receives the income,
+        and whether permanent establishment or reporting rules
+        apply. Tax rates, exemptions, incentives, and filing
+        requirements can change. Verify current rules with the
+        relevant tax authorities or a qualified professional.
+
+  utter_exchange_rate:
+    - text: >
+        An exchange rate expresses the value of one currency
+        in another. Cambodia uses the Cambodian riel (KHR) and
+        Vietnam uses the Vietnamese dong (VND); USD is also
+        widely used in Cambodia's financial environment.
+        If an investor earns revenue in VND but measures returns
+        in USD or KHR, exchange-rate changes can increase or
+        decrease the value of those returns. Consider conversion
+        spreads, transfer fees, settlement arrangements, and
+        currency restrictions. Always confirm the quote direction:
+        for example, KHR per VND is not the same as VND per KHR.
+        No live exchange rate is provided by this response.
+
+  utter_financial_system:
+    - text: >
+        A financial system connects savers, borrowers, investors,
+        businesses, banks, financial markets, payment providers,
+        regulators, and other financial institutions. It supports
+        payments, savings, credit, investment, risk management,
+        and capital allocation. Cambodia's system includes
+        banking and other regulated financial institutions, while
+        Vietnam has its own banking system, securities markets,
+        and financial regulators. Cross-border business may
+        require banking due diligence, documentation, compliant
+        payment channels, and currency conversion. The relevant
+        rules depend on the transaction and current regulations.
+
+  utter_wacc:
+    - text: >
+        Weighted Average Cost of Capital (WACC) estimates a
+        company's blended cost of equity and debt, weighted by
+        their proportions in its capital structure. A common
+        formula is WACC = E/(D+E) × Re + D/(D+E) × Rd × (1-T),
+        where E is equity value, D is debt value, Re is the cost
+        of equity, Rd is the cost of debt, and T is the applicable
+        tax rate in the model. WACC is often used to discount
+        operating cash flows when the assumptions are appropriate.
+        For a Cambodia-Vietnam project, use consistent currency,
+        cash-flow assumptions, financing weights, and risk estimates.
+
+  utter_cash_flow:
+    - text: >
+        Cash flow measures money entering and leaving a business
+        during a period. Operating cash flow comes from core
+        operations; investing cash flow includes purchases or
+        sales of long-term assets; financing cash flow includes
+        borrowing, debt repayment, and equity transactions.
+        For an investment appraisal, estimate the incremental
+        project cash flows rather than relying only on accounting
+        profit. Include working capital, capital expenditure,
+        taxes, and the expected value at the end of the project.
+        Separate assumptions from verified financial data.
+
+  utter_risk_return:
+    - text: >
+        Risk and return describe the uncertainty associated with
+        an investment and its possible outcomes. Common risks
+        include market, credit, liquidity, operational, legal,
+        political, and foreign-exchange risk. Higher expected
+        returns often require accepting greater risk, but higher
+        risk does not guarantee higher returns. Cross-border
+        investors should consider their investment horizon,
+        ability to absorb losses, diversification, and exit options.
+
+  utter_inflation:
+    - text: >
+        Inflation is a sustained increase in the general price
+        level, reducing the purchasing power of money. It affects
+        operating expenses, wages, consumer demand, interest
+        rates, and the real value of investment returns. When
+        comparing projects in Cambodia and Vietnam, consider
+        which currency the cash flows use and whether forecasts
+        are expressed in nominal or real terms. Match nominal
+        cash flows with nominal discount rates, and real cash
+        flows with real discount rates.
+
+  utter_payback_period:
+    - text: >
+        The payback period estimates how long an investment
+        takes to recover its initial cost from cash inflows.
+        A simple payback calculation adds expected cash inflows
+        until the original investment is recovered. Discounted
+        payback uses discounted cash flows instead. Payback is
+        easy to understand but can ignore cash flows after the
+        recovery date and may not measure total value created.
+        Use it alongside NPV and IRR when comparing projects.
+
+  utter_foreign_direct_investment:
+    - text: >
+        Foreign Direct Investment (FDI) involves a cross-border
+        investment intended to establish a lasting interest or
+        influence in a business. It can involve creating a new
+        operation, expanding a facility, or acquiring an interest
+        in an existing company. Cambodia-Vietnam FDI analysis
+        should consider sector eligibility, ownership limits,
+        licensing, labor, land-use rights, logistics, taxes,
+        financing, and repatriation of profits. The applicable
+        legal requirements must be verified for the specific
+        investor, industry, and destination country.
+
+  utter_banking_and_payments:
+    - text: >
+        Cross-border payments move funds between people,
+        businesses, or financial institutions in different
+        countries. Costs may include bank charges, intermediary
+        fees, exchange-rate spreads, and compliance-related
+        delays. Before transferring investment capital between
+        Cambodia and Vietnam, verify the receiving institution,
+        currency, payment purpose, supporting documents, transfer
+        limits, and settlement timeline with your bank. Never
+        assume a payment route or foreign-currency conversion
+        is available without checking the provider's current terms.
+
+  utter_investment_comparison:
+    - text: >
+        To compare two investment projects, examine NPV, IRR,
+        required return, initial capital, cash-flow timing,
+        liquidity, financing, taxes, and risk. NPV estimates
+        value created in monetary terms, while IRR expresses
+        a rate of return. A project with the higher IRR does
+        not always create more total value. For Cambodia-Vietnam
+        comparisons, use consistent assumptions for currency,
+        forecast period, inflation, tax treatment, and risk.
+        Do not compare results built on incompatible assumptions.
+
+  utter_financial_model:
+    - text: >
+        A financial model translates business assumptions into
+        projected revenue, expenses, taxes, investment spending,
+        financing, and cash flows. A cross-border investment
+        model should state its assumptions for market demand,
+        exchange rates, inflation, operating costs, tax treatment,
+        capital expenditure, and funding. Use base, optimistic,
+        and downside scenarios, and test how NPV and cash flows
+        change when key assumptions change. Label estimates
+        clearly and distinguish them from verified data.
+
+  utter_regulatory_caution:
+    - text: >
+        Investment laws, tax rules, ownership conditions,
+        foreign-exchange requirements, and licensing rules
+        differ between Cambodia and Vietnam and may change.
+        This assistant's educational explanations are not a
+        substitute for current official sources. Before making
+        an investment decision, verify the relevant rules with
+        Cambodia's Council for the Development of Cambodia,
+        the competent Vietnamese authorities, tax authorities,
+        and qualified local advisers.
+
+# new line
+
+  utter_depreciation_explanation:
+    - text: >
+        Depreciation allocates the cost of a depreciable asset
+        over its useful life under the selected accounting or
+        tax method. For the AngkorFresh teaching case, the
+        provisional fixed investment is USD 1,750,000 after
+        separating USD 250,000 of working capital from the
+        USD 2,000,000 total investment. A 20% straight-line
+        rate would imply USD 350,000 annual depreciation if
+        the entire fixed investment is depreciable under the
+        stated assumption. Verify the actual asset breakdown
+        and tax depreciation rules before using this figure.
+
+  utter_tax_explanation:
+    - text: >
+        Taxable profit is not necessarily the same as cash
+        flow. In the simplified teaching model, EBIT is
+        sales minus cash operating costs and depreciation.
+        The case's illustrative 20% tax assumption is for
+        teaching purposes only and is not a verified
+        Vietnamese statutory tax rate. Actual treatment
+        requires current official research.
+
+  utter_operating_cash_flow:
+    - text: >
+        A simplified operating cash-flow calculation starts
+        with EBIT, subtracts modeled cash taxes, and adds back
+        non-cash depreciation. Additional capital expenditure
+        and changes in working capital must then be accounted
+        for when calculating project free cash flow. Keep
+        operating cash flow separate from the cash ultimately
+        received by the Cambodian parent.
+
+  utter_working_capital:
+    - text: >
+        Working capital is cash tied up in items such as
+        inventory and receivables, net of relevant operating
+        liabilities. The initial investment is recorded at
+        Year 0. Additional working capital required as sales
+        grow creates further cash outflows, while recoverable
+        working capital may generate a terminal inflow.
+        Avoid counting the same investment or recovery twice.

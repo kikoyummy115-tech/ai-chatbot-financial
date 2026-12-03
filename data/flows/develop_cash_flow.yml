@@ -1,0 +1,21 @@
+flows:
+  develop_cash_flow:
+    description: >
+      Guide a student through the initial investment
+      for the AngkorFresh Cambodia investment in Vietnam.
+      Help identify total investment, working capital,
+      fixed investment, and Year 0 cash outflow.
+    steps:
+      - action: utter_introduce_cash_flow_model
+
+      - collect: initial_investment
+        description: >
+          The total investment at Year 0, including
+          working capital.
+
+      - collect: working_capital
+        description: >
+          The amount of the initial investment allocated
+          to working capital.
+
+      - action: action_validate_initial_investment

@@ -1,0 +1,21 @@
+{
+  "vietnam_to_cambodia": {
+    "projects": 223,
+    "registered_capital_usd": 3400000000,
+    "sectors": [
+      "Agriculture",
+      "Telecommunications",
+      "Finance and banking",
+      "Aviation",
+      "Food processing",
+      "Trade and services"
+    ],
+    "source_url": "https://cambodiakingdom.com/legal-services/invest-in-cambodia/cambodia-vs-vietnam-investment"
+  },
+  "cambodia_to_vietnam": {
+    "projects": 50,
+    "registered_capital_usd": 81600000,
+    "source_url": "https://cambodiakingdom.com/legal-services/invest-in-cambodia/cambodia-vs-vietnam-investment"
+  },
+  "data_note": "Figures supplied for the CAVI AI knowledge base. Publication date and current accuracy have not yet been independently verified."
+}

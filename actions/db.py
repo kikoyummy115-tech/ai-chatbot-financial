@@ -55,33 +55,3 @@ def add_contact(session_id: str, contact: Contact) -> None:
 
 def write_contacts(session_id: str, contacts: List[Contact]) -> None:
     write_db(session_id, CONTACTS, [c.model_dump() for c in contacts])
-
-
-### NEW MODEL ###
-
-class Expense(BaseModel):
-    description: str
-    amount: str
-    category: str
-    currency: str = "USD"
-    
-
-EXPENSES = "expenses.json"
-
-
-def get_expenses(session_id: str) -> List[Expense]:
-    return [
-        Expense(**item)
-        for item in read_db(session_id, EXPENSES)
-    ]
-
-
-def add_expense(session_id: str, expense: Expense) -> None:
-    expenses = get_expenses(session_id)
-    expenses.append(expense)
-
-    write_db(
-        session_id,
-        EXPENSES,
-        [item.model_dump() for item in expenses],
-    )

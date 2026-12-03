@@ -1,9 +1,9 @@
 recipe: default.v1
-assistant_id: largo-operator
+assistant_id: damaged-dado
 language: en
 pipeline:
-- name: CompactLLMCommandGenerator
-  llm:
-    model_group: openai-gpt-5-1
+  - name: CompactLLMCommandGenerator
+    llm:
+      model_group: openai-gpt-5-1
 policies:
-- name: FlowPolicy
+  - name: FlowPolicy

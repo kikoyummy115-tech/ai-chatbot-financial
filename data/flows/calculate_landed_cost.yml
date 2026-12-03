@@ -1,0 +1,21 @@
+flows:
+  calculate_landed_cost:
+    description: >
+      Calculate the landed cost, total expenses, revenue,
+      and estimated profit for goods exported from Cambodia
+      to Vietnam. Use this flow when a user asks about
+      export costs, shipping costs, product costs,
+      or cross-border profitability.
+
+    steps:
+      - collect: product_name
+
+      - collect: quantity_kg
+
+      - collect: purchase_price_per_kg
+
+      - collect: transport_cost
+
+      - collect: selling_price_per_kg
+
+      - action: action_calculate_landed_cost

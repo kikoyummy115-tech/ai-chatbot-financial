@@ -5,20 +5,16 @@ flows:
     steps:
       - collect: "add_contact_handle"
         description: "a user handle starting with @"
-
       - collect: "add_contact_name"
         description: "a name of a person"
-
       - collect: "add_contact_confirmation"
         ask_before_filling: true
-
         next:
           - if: "slots.add_contact_confirmation is not true"
             then:
               - action: utter_add_contact_cancelled
                 next: END
           - else: add_contact
-
       - id: add_contact
         action: add_contact
         next:

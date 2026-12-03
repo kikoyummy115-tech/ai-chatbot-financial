@@ -1,0 +1,39 @@
+slots:
+  annual_revenue:
+    type: text
+    mappings:
+      - type: controlled
+
+  annual_operating_cost:
+    type: text
+    mappings:
+      - type: controlled
+
+  project_years:
+    type: text
+    mappings:
+      - type: controlled
+
+  investment_npv:
+    type: float
+    mappings:
+      - type: controlled
+
+responses:
+  utter_ask_initial_investment:
+    - text: "What is the initial investment? For example, 2,000,000 USD."
+
+  utter_ask_annual_revenue:
+    - text: "What is the expected first-year revenue?"
+
+  utter_ask_annual_operating_cost:
+    - text: "What are the expected first-year operating costs?"
+
+  utter_ask_project_years:
+    - text: "How many years will the project run?"
+
+  utter_investment_appraisal_complete:
+    - text: "Your investment appraisal calculation is complete."
+
+actions:
+  - action_calculate_investment_appraisal

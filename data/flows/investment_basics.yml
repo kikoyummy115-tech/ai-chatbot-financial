@@ -1,0 +1,8 @@
+flows:
+  investment_basics:
+    description: >
+      Explain investing between Cambodia and Vietnam,
+      including investment opportunities, cross-border
+      risks, foreign investment, taxes, and regulations.
+    steps:
+      - action: utter_investment_basics

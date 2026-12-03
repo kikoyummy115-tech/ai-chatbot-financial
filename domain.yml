@@ -1,0 +1,53 @@
+version: "3.1"
+
+intents:
+  - greet
+  - calculate_npv
+  - run_scenario
+  - check_risks
+  - ask_tax_rules
+
+entities:
+  - scenario
+  - remittance_rate
+  - displacement_rate
+
+slots:
+  scenario:
+    type: text
+    initial_value: "base"
+    mappings:
+      - type: from_entity
+        entity: scenario
+  remittance_rate:
+    type: float
+    initial_value: 1.0
+    mappings:
+      - type: from_entity
+        entity: remittance_rate
+  displacement_rate:
+    type: float
+    initial_value: 0.30
+    mappings:
+      - type: from_entity
+        entity: displacement_rate
+
+responses:
+  utter_greet:
+    - text: "Hello! I am CAVI AI, your Financial Assistant for the MekongFresh Cambodia investment appraisal. Ask me to calculate Base/Downside/Upside NPV, test remittance rates, or audit cross-border tax and FX risks."
+  utter_ask_tax_rules:
+    - text: |
+        **MekongFresh Tax & Repatriation Rules (to verify with local advisors):**
+        1. **Cambodia Corporate Profit Tax:** 20% on positive taxable profit (straight-line depreciation: 20%/yr).
+        2. **Distribution / Withholding Tax:** 5% on cash dividends remitted (including Year 5 terminal release).
+        3. **Transfer Fee:** 0.5% deducted after distribution tax.
+        4. **Vietnam Parent Tax:** Assumed 0% additional tax after foreign tax relief (must verify treaty/credit conditions).
+
+actions:
+  - action_calculate_mekong_npv
+  - action_audit_assumptions
+  - action_get_investment_statistics
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
